@@ -1,10 +1,12 @@
 ### 1. Android 10++ 配置
- ##### **targetSdkVersion >= 29 清单文件中加上 android:requestLegacyExternalStorage="true"** 
- ##### **targetSdkVersion >= 29 清单文件中加上 android:requestLegacyExternalStorage="true"**
- ##### **targetSdkVersion >= 29 清单文件中加上 android:requestLegacyExternalStorage="true"**
-
+``` xml
+<application
+  ...
+  android:requestLegacyExternalStorage="true">
+  ...
+</application>
+```
 ***
-
 ### 2. SuperActivity
 若 SuperActivity 部分功能无法获取数据，请注意 ZFileStipulateAsync中的判定条件：即只有 size > 0 才会显示到列表上
 

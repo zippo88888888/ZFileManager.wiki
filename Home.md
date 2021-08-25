@@ -8,7 +8,7 @@
 ```
 ***
 ### 2. SuperActivity
-若 SuperActivity 部分功能无法获取数据，请注意 ZFileStipulateAsync中的判定条件：即只有 size > 0 才会显示到列表上
+若 SuperActivity 部分功能无法获取数据，请注意 ZFileStipulateAsync中的判定条件：即只有 size > 0 才会显示到列表上，如有需要，请继承ZFileStipulateAsync
 
 ***
 ### 3. QQ、微信文件

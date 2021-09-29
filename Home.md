@@ -1,4 +1,4 @@
-### 0. ROOT情况下 问题
+### 0. ROOT情况下的问题不予解决
 ### 1. Android 10++ 配置
 ``` xml
 <application

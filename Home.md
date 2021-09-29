@@ -1,3 +1,4 @@
+### 0. ROOT情况下 问题
 ### 1. Android 10++ 配置
 ``` xml
 <application
@@ -8,7 +9,7 @@
 ```
 ### 2. 文件获取
 * 无法获取文件列表数据
-1. 请检查所有权限是否已经给予，AndroidManifest 是否已配置 android:requestLegacyExternalStorage="true"
+1. 请检查所有权限是否已经给予（特别是所有文件访问权限），AndroidManifest 是否已配置 android:requestLegacyExternalStorage="true"
 2. 部分系统的安全管家会自动拦截
 3. Android 11及以上版本中 Android/data目录数据无法获取！
 * SuperActivity 
@@ -16,4 +17,4 @@
 2. SuperActivity 中部分功能只是本库的一个扩展，请选择性的使用！
 ### 3. QQ、微信文件
 1. 部分QQ或微信文件由于保存在 Android/data目录中，这部分文件属实无法获取到！
-2. 正常情况下若QQ或微信部分数据无法获取，请告知作者 QQ或微信的保存路径！作者会在下一版本中新增该目录！解决办法，自定义QQ、微信文件获取即可，参考demo
+2. 正常情况下若QQ或微信部分数据无法获取，请告知作者 QQ或微信的保存路径！作者会在下一版本中新增该目录！解决办法，在 ZFileConfiguration.qwData 配置路径即可！

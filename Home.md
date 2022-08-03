@@ -1,7 +1,7 @@
 ### 目录
 > **使用前请阅读下面的文档，他会让你避免很多问题并更好的了解ZFileManager**
 <div align="center">
-   <img src = "https://github.com/zippo88888888/ZFileManager/blob/master/app/src/main/assets/ZFileManager.png" width=1100 />
+   <img src = "https://github.com/zippo88888888/ZFileManager/blob/master/app/src/main/assets/ZFileManager.png" width=1200 />
 </div>
 
 [依赖->最新版本](https://github.com/zippo88888888/ZFileManager/wiki/%E7%89%88%E6%9C%AC)

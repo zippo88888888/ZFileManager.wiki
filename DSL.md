@@ -27,10 +27,10 @@
             }
         }
 ```
-> **请注意：除 `result` 必须需要每次都配置，其他配置 配置一次即可！若存在动态变动，只需要在 使用 `result` 前配置即可**  
-> **通常来说 一个项目的图片加载框架只有一个，图片配置什么的都是公用的。**  
-> **建议：不需要配置 `imageLoade`，只需要在 `Application` 中 `getZFileHelp().init(MyFileImageListener())` 调用一次即可**  
-> **另外：当开发者嵌套在Fragment 或 ViewPage + Fragment中使用时，DSL方式会失效**
+> **0. 请注意：除 `result` 必须需要每次都配置，其他配置 配置一次即可！若存在动态变动，只需要在 使用 `result` 前配置即可**  
+> **1. 通常来说： 一个项目的图片加载框架只有一个，图片配置什么的都是公用的。**  
+> **2. 建议：不需要配置 `imageLoade`，只需要在 `Application` 中 `getZFileHelp().init(MyFileImageListener())` 调用一次即可**  
+> **3. 另外：当开发者嵌套在Fragment 或 ViewPage + Fragment中使用时，DSL方式会失效**
 
 ### 举个栗子
 

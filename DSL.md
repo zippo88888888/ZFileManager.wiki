@@ -22,6 +22,9 @@
             fileOpen {
                 // 配置 ZFileOpenListener
             }
+            fileOther { 
+               // 配置 ZFileOtherListener        
+            }
             result {
                 // 获取结果
             }

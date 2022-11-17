@@ -8,6 +8,8 @@
 # 
 [基本使用](https://github.com/zippo88888888/ZFileManager/wiki/%E4%BD%BF%E7%94%A8)
 #
+[配置信息](https://github.com/zippo88888888/ZFileManager/wiki/%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF)
+#
 [自定义](https://github.com/zippo88888888/ZFileManager/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89)
 #
 [DSL](https://github.com/zippo88888888/ZFileManager/wiki/DSL)

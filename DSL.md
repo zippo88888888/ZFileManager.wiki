@@ -22,6 +22,12 @@
             fileOpen {
                 // 配置 ZFileOpenListener
             }
+            fileClick {
+                // 配置 ZFileClickListener
+            }
+            fileBadgeHint {
+                // 配置 ZFileFolderBadgeHintListener
+            }
             fileOther { 
                // 配置 ZFileOtherListener        
             }

@@ -28,6 +28,9 @@
             fileBadgeHint {
                 // 配置 ZFileFolderBadgeHintListener
             }
+            fileSAF {
+                // 配置 ZFileSAFListener 
+            }
             fileOther { 
                // 配置 ZFileOtherListener        
             }
